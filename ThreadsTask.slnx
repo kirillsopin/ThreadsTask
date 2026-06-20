@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ProgressBarTask/ProgressBarTask.csproj" />
+  <Project Path="ThreadsTask/ThreadsTask.csproj" />
+</Solution>
